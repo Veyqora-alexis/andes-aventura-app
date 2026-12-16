@@ -2,6 +2,19 @@
 
 Aplicación Android nativa en Kotlin para la empresa ficticia **Andes Aventura**, dedicada al turismo de aventura en Cusco. Sirve para gestionar reservas: lista, detalle, registro, cambio de estado y punto de encuentro en Google Maps.
 
+## Capturas
+
+| Splash | Inicio de sesión | Registro |
+|:---:|:---:|:---:|
+| <img src="docs/capturas/01-splash.jpg" width="220"> | <img src="docs/capturas/02-login.jpg" width="220"> | <img src="docs/capturas/03-registro.jpg" width="220"> |
+
+## Tecnologías
+
+- **Kotlin** y Android SDK 35 (mínimo Android 9, API 28)
+- **View Binding**, Material Components, RecyclerView y Navigation Drawer
+- **Firebase Authentication** (correo y contraseña) y **Cloud Firestore**
+- **Google Maps SDK** y servicios de ubicación
+
 ## Requisitos
 
 - Android Studio (versión reciente, con la JBR integrada).
@@ -15,7 +28,7 @@ Aplicación Android nativa en Kotlin para la empresa ficticia **Andes Aventura**
 
 1. Clonar el repositorio:
    ```bash
-   git clone <url-del-repositorio>
+   git clone https://github.com/alexis20010211/<nombre-del-repositorio>.git
    ```
 2. Abrir la carpeta del proyecto en Android Studio y esperar a que termine la sincronización de Gradle.
 3. Agregar la API Key de Google Maps en `local.properties`, en la raíz del proyecto. Este archivo no se sube al repositorio:
@@ -45,7 +58,7 @@ No hay usuario de prueba: la cuenta se crea desde la pantalla **Regístrate**.
 1. **Splash** (5 segundos): logo y nombre de la empresa.
 2. **Login**:
    - Con campos vacíos o un correo inválido, el formulario muestra errores de validación.
-   - Con las credenciales demo se entra a la app.
+   - Con una cuenta creada desde **Regístrate** se entra a la app.
 3. **Inicio** (Navigation Drawer):
    - El menú tiene Inicio, Nosotros, Contactos y Login.
    - **Nosotros:** presentación, misión, visión y valores de la empresa.
@@ -74,3 +87,7 @@ app/src/main/java/com/andesaventura/app/
 ├── adapter/    Adapters del RecyclerView
 └── ui/         Activities y fragments/ (Navigation Drawer)
 ```
+
+## Autores
+
+Proyecto académico desarrollado por **Alexis** ([@alexis20010211](https://github.com/alexis20010211)) junto con [@biondamd](https://github.com/biondamd).

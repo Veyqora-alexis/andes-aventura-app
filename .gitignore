@@ -1,13 +1,34 @@
+# Android Studio / IntelliJ
 *.iml
-.gradle/
-/local.properties
 /.idea/
-.DS_Store
-/build/
-/app/build/
+.gradle/
+.kotlin/
+/local.properties
 /captures/
 .externalNativeBuild/
 .cxx/
 
-# Firebase (no subir credenciales)
+# Compilados
+/build/
+/app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Firmas y secretos (no subir nunca)
+*.jks
+*.keystore
+.env
 app/google-services.json
+
+# Copias de respaldo
+App-Movil-GestionDeReservas/
+*.bak
+*.orig
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
